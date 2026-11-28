@@ -1,0 +1,5 @@
+apiVersion: v2
+name: moodmap-workload
+description: One color of the MoodMap Radio deployment
+type: application
+version: 0.1.0

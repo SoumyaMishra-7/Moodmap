@@ -1,0 +1,5 @@
+apiVersion: v2
+name: moodmap-routing
+description: Stable Service for MoodMap Radio blue-green traffic
+type: application
+version: 0.1.0

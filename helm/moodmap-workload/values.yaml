@@ -1,0 +1,11 @@
+instance: moodmap
+color: blue
+image: ""
+replicaCount: 2
+imagePullSecrets: []
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 512Mi

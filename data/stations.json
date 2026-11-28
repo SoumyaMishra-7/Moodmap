@@ -1,0 +1,47 @@
+[
+  {
+    "id": "purane-nagme",
+    "title": "पुराने नग़मे",
+    "subtitle": "Retro classics",
+    "description": "Cassette-shop classics for slow afternoons and old photographs.",
+    "artwork": "/bg/purane-nagme.png",
+    "accent": "#f7b955",
+    "tracks": [
+      { "id": "pn-01", "title": "O Mere Dil Ke Chain", "artist": "Kishore Kumar", "videoId": "hA4XBIw87qk", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "pn-02", "title": "Yeh Shaam Mastani", "artist": "Kishore Kumar", "videoId": "Ypyekxaj3gw", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "pn-03", "title": "Chura Liya Hai Tumne Jo Dil Ko", "artist": "Asha Bhosle, Mohammed Rafi", "videoId": "o8qRWa5u4eo", "startSeconds": 7, "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "pn-04", "title": "Lag Ja Gale", "artist": "Lata Mangeshkar", "videoId": "sCIiVN0zIGE", "startSeconds": 282, "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "pn-05", "title": "Ek Ajnabee Haseena Se", "artist": "Kishore Kumar", "videoId": "sCIiVN0zIGE", "startSeconds": 1411, "sourceType": "YouTube", "embedTestStatus": "unverified" }
+    ]
+  },
+  {
+    "id": "safarnama",
+    "title": "सफ़रनामा",
+    "subtitle": "Road trip",
+    "description": "Windows down, the last light on the highway, and a song for every mile.",
+    "artwork": "/bg/safarnama.png",
+    "accent": "#ff7c50",
+    "tracks": [
+      { "id": "sf-01", "title": "Ilahi", "artist": "Arijit Singh", "videoId": "fdubeMFwuGs", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "sf-02", "title": "Safarnama", "artist": "Lucky Ali", "videoId": "7mTDBsdfw88", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "sf-03", "title": "Phir Se Ud Chala", "artist": "Mohit Chauhan", "videoId": "2mWaqsC3U7k", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "sf-04", "title": "Aao Milo Chalen", "artist": "Shaan, Ustad Sultan Khan", "videoId": "Mo5tQDcs__g", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "sf-05", "title": "Khaabon Ke Parindey", "artist": "Mohit Chauhan, Alyssa Mendonsa", "videoId": "R0XjwtP_iTY", "sourceType": "YouTube", "embedTestStatus": "unverified" }
+    ]
+  },
+  {
+    "id": "baarish-ke-baad",
+    "title": "बारिश के बाद",
+    "subtitle": "Neon rainy night · soft romantic indie",
+    "description": "A little purple sky, wet pavement, and songs that sound better after midnight.",
+    "artwork": "/bg/baarish-ke-baad.png",
+    "accent": "#00e5ff",
+    "tracks": [
+      { "id": "bb-01", "title": "Baarishein (Acoustic)", "artist": "Anuv Jain", "videoId": "NLKwRW2y-sg", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "bb-02", "title": "Alag Aasmaan", "artist": "Anuv Jain", "videoId": "i1IDh_ZoJgI", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "bb-03", "title": "Kasoor", "artist": "Prateek Kuhad", "videoId": "BmUe3-sfr7E", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "bb-04", "title": "Kho Gaye Hum Kahan", "artist": "Jasleen Royal, Prateek Kuhad", "videoId": "vt4jX0iRgCg", "sourceType": "YouTube", "embedTestStatus": "unverified" },
+      { "id": "bb-05", "title": "Jo Tum Mere Ho", "artist": "Anuv Jain", "videoId": "ilNt2bikxDI", "sourceType": "YouTube", "embedTestStatus": "unverified" }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["instance", "color", "image", "replicaCount"],
+  "properties": {
+    "instance": {
+      "type": "string",
+      "pattern": "^[a-z]([a-z0-9-]{0,45}[a-z0-9])?$"
+    },
+    "color": {
+      "enum": ["blue", "green"]
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-zA-Z0-9._:/-]*@sha256:[0-9a-f]{64}$"
+    },
+    "replicaCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "imagePullSecrets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "type": "string", "minLength": 1 } },
+        "additionalProperties": false
+      }
+    },
+    "resources": {
+      "type": "object"
+    }
+  }
+}
